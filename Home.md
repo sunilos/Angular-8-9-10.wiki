@@ -23,7 +23,7 @@ You can download and install node JS from https://nodejs.org
 
 After installation you can verify Node JS installation by opening command prompt and run command:
 
-C:\test>  node –v 
+`C:\test>  node –v `
 
 It will print the version of installed Node environment.
 
@@ -31,8 +31,8 @@ It will print the version of installed Node environment.
 
 You can run following command to install Angular CLI v 6.0.0.
 
->npm install @angular/cli -g
+`npm install @angular/cli -g`
 
 After installation you can check version of Angular by running the following command:
 
->ng version
+`ng version`
