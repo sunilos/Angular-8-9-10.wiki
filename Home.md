@@ -5,10 +5,10 @@ In this example we have created two components for Welcome and Login page.
 1. Welcome page displays welcome message
 1. Login page accepts login id and password and authenticate them. After successful authentication login forwards request to Welcome page.
 
-#Technologies Used
+# Technologies Used
 Angular 6
 
-#Installation and Configuration 
+# Installation and Configuration 
 
 In order to install Angular you need following packages:
 
