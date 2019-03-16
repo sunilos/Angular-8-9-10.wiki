@@ -29,6 +29,7 @@ It will generate a template project inside c:/SOSAngular folder.  Inside c:/SOSA
 * c:/SOSAngular/src/app/app.component.ts
 * c:/SOSAngular/src/app/app.component.html
 * c:/SOSAngular/src/app/app.module.ts
+* c:/SOSAngular/src/app/app-routing.module.ts
 
 For your user interface pages like Welcome, Login, Change Password, My Profile you have to generated components. For one page you will create one component. All generated components are kept in ./src/app folder.
 
