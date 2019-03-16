@@ -26,8 +26,6 @@ It will generate a template project inside c:/SOSAngular folder.  Inside c:/SOSA
 * c:/SOSAngular/node_modules
 * c:/SOSAngular/src
 * c:/SOSAngular/src/app
-* c:/SOSAngular/src/app
-* c:/SOSAngular/src/app
 * c:/SOSAngular/src/app/app.component.ts
 * c:/SOSAngular/src/app/app.component.html
 * c:/SOSAngular/src/app/app.module.ts
