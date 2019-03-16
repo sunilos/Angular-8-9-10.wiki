@@ -9,7 +9,7 @@ Let’s go step by step to build your first application.
 
 #Create a project and run it
 
-## Create your first project named ‘SOSAngular’
+## [1] Create your first project named ‘SOSAngular’
 
 Angular provides command line tool to create a project and its required folder structure.
 
@@ -34,7 +34,7 @@ It will generate a template project inside c:/SOSAngular folder.  Inside c:/SOSA
 
 For your user interface pages like Welcome, Login, Change Password, My Profile you have to generated components. For one page you will create one component. All generated components are kept in ./src/app folder.
 
-## Run your project
+## [2] Run your project
 
 Now your project is ready with default index page.  
 
@@ -51,3 +51,21 @@ Option -o will start your browser and open application from http://localhost:420
 If you are able to see following screen then congratulations your first application is working.
 
 ![](http://img.sunilos.com/angular6/angpage.png)
+
+## [3] Key components 
+
+Created project contains following key components:
+
+**[1] /src/app/app.module.ts: **
+This is the configuration file of entire project. All application elements are imported and configured in this file. It is a TypeScript program. Key application elements are router, providers, components and modules.
+It bootstraps root component AppComponent with html page.
+All new generated components are automatically imported and configured in this file.
+
+**[2] /src/app/app.component.ts:**
+It defines root component of the application.  It displays application main template html page. It contains <router-outlet> tag. This tag is replaced by other application pages as mapped in routing.
+
+**[3]/src/app/app-routing.module.ts:**
+It is another module that defines routing. It maps request urls with UI components. It is included in main module class app.module.ts.
+
+**[4] /src/styles.css:**
+It contains CSS classes and configuration that is applied to entire application
