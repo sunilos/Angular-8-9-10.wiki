@@ -67,9 +67,11 @@ Method Signin() is defined for user authentication. Method does authentication a
 
 `<form >`
 
-  `User ID: <input [(ngModel)]="userId" name="userId" type="text"> ` 
+  `User ID: <input [(ngModel)]="userId" name="userId" type="text">` 
 
-  `Password: <input [(ngModel)]="password" name="password" type="password"> <button (click)="signIn()">Sign In</button>`
+  `Password: <input [(ngModel)]="password" name="password" type="password">`
+
+  `<button (click)="signIn()">Sign In</button>`
 
 `</form>`
 
