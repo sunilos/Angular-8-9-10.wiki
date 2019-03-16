@@ -56,7 +56,7 @@ If you are able to see following screen then congratulations your first applicat
 
 Created project contains following key components:
 
-**[1] /src/app/app.module.ts: **
+**[1] /src/app/app.module.ts:**
 
 This is the configuration file of entire project. All application elements are imported and configured in this file. It is a TypeScript program. Key application elements are router, providers, components and modules.
 It bootstraps root component AppComponent with html page.
