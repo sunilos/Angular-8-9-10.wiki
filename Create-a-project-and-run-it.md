@@ -1,4 +1,4 @@
-Let’s create an application that contains Login and Welcome pages. Login page has HTML form that accepts Login id and password. When you submit Login page credential is authenticated and Welcome page is displayed.
+Let’s create an application that contains Login and Welcome pages. Login page has HTML form that accepts Login id and password. When you submit Login page, credential is authenticated and Welcome page is displayed.
  
 ![](http://img.sunilos.com/angular6/pages.png)
 
