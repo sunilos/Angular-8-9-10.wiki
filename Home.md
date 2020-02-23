@@ -42,3 +42,13 @@ You can run following command to install Angular CLI v 6.0.0.
 After installation you can check version of Angular by running the following command:
 
 `ng version`
+
+## Bootstrap Integration
+
+This app integrates Bootstrap 4 using following steps
+
+`npm install bootstrap --save`
+
+`import your bootstrap css on src\style.css`
+
+`@import "~bootstrap/dist/css/bootstrap.css";`
