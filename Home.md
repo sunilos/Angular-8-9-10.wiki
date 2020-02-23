@@ -33,7 +33,7 @@ After installation you can verify Node JS installation by opening command prompt
 
 It will print the version of installed Node environment.
 
-## Install Angular 6
+## Install Angular 8
 
 You can run following command to install Angular CLI v 6.0.0.
 
